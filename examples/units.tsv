@@ -1,0 +1,6 @@
+unit	dimension	scale	offset
+K	temperature	1	0
+C	temperature	1	273.15
+m	length	1	0
+cm	length	0.01	0
+kPa	pressure	1000	0

@@ -1,0 +1,8 @@
+sensor	unit	value
+cold-room	C	2
+cold-room	K	275.15
+cold-room	K	280.15
+tank-depth	cm	50
+tank-depth	kPa	25
+tank-depth	in	20
+spare-probe	C	3
